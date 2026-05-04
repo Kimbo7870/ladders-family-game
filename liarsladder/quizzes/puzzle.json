@@ -1,0 +1,83 @@
+[
+  {
+    "id": "puzzle_001",
+    "category": "Puzzle",
+    "question": "You start at the Blue square. You have to reach the Green square while filling every white square. Which direction do you move first (Up, Down, Left, Right)?",
+    "timer": 45,
+    "image": "media/images/puzzle_1.png",
+    "acceptable_answers": ["Right"],
+    "played": false
+  },
+  {
+    "id": "puzzle_002",
+    "category": "Puzzle",
+    "question": "Enter the number of triangles",
+    "timer": 45,
+    "image": "media/images/puzzle_2.png",
+    "acceptable_answers": ["8"],
+    "played": false
+  },
+  {
+    "id": "puzzle_003",
+    "category": "Puzzle",
+    "question": "What position (1-12) should you add a single line to make the equation true?",
+    "timer": 45,
+    "image": "media/images/puzzle_3.png",
+    "acceptable_answers": ["2, 4, or 6", "2", "4", "6"],
+    "played": false
+  },
+  {
+    "id": "puzzle_004",
+    "category": "Puzzle",
+    "question": "Which square does the word DOG start? (Answer format example: 'A1')",
+    "timer": 45,
+    "image": "media/images/puzzle_4.png",
+    "acceptable_answers": ["C8"],
+    "played": false
+  },
+  {
+    "id": "puzzle_005",
+    "category": "Puzzle",
+    "question": "What word does this say?",
+    "timer": 45,
+    "image": "media/images/puzzle_5.png",
+    "acceptable_answers": ["Hello!", "Hello"],
+    "played": false
+  },
+  {
+    "id": "puzzle_006",
+    "category": "Puzzle",
+    "question": "What parking spot is the car on?",
+    "timer": 45,
+    "image": "media/images/puzzle_6.png",
+    "acceptable_answers": ["87"],
+    "played": false
+  },
+  {
+    "id": "puzzle_007",
+    "category": "Puzzle",
+    "question": "What does this mean?",
+    "timer": 45,
+    "image": "media/images/puzzle_7.png",
+    "acceptable_answers": ["The lesser of two evils", "The lesser of two evils."],
+    "played": false
+  },
+  {
+    "id": "puzzle_008",
+    "category": "Puzzle",
+    "question": "What does this mean?",
+    "timer": 45,
+    "image": "media/images/puzzle_8.png",
+    "acceptable_answers": ["enlightening", "enlight", "enlighten", "enlightens", "enlightener", "enlights"],
+    "played": false
+  },
+  {
+    "id": "puzzle_009",
+    "category": "Puzzle",
+    "question": "What does this mean?",
+    "timer": 45,
+    "image": "media/images/puzzle_9.png",
+    "acceptable_answers": ["back to basics", "back 2 basics", "scisab2"],
+    "played": false
+  }
+]

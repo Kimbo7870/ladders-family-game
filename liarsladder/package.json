@@ -1,0 +1,19 @@
+{
+  "name": "ladder-game",
+  "version": "1.0.0",
+  "description": "Local-network multiplayer Ladder Game party game.",
+  "main": "server.js",
+  "scripts": {
+    "postinstall": "node scripts/copy-vendor.js && node scripts/create-placeholders.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "heic2any": "^0.0.4",
+    "qrcode": "^1.5.4",
+    "socket.io": "^4.7.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

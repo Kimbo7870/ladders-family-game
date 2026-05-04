@@ -1,0 +1,29 @@
+[
+  {
+    "id": "multiple_choice_001",
+    "category": "Multiple Choice",
+    "question": "Which movie features the line, \"Do or do not. There is no try\"?",
+    "timer": 15,
+    "options": ["A New Hope", "The Empire Strikes Back", "The Last Jedi", "Return of the Jedi"],
+    "acceptable_answer": "The Empire Strikes Back",
+    "played": false
+  },
+  {
+    "id": "multiple_choice_002",
+    "category": "Multiple Choice",
+    "question": "The line \"Show me the money!\" is from which movie?",
+    "timer": 20,
+    "options": ["The Wolf of Wall Street", "Moneyball", "Jerry Maguire", "The Big Short"],
+    "acceptable_answer": "Jerry Maguire",
+    "played": false
+  },
+  {
+    "id": "multiple_choice_00",
+    "category": "Multiple Choice",
+    "question": "Who is most likely to fall asleep during a movie?",
+    "timer": 15,
+    "options": ["Mom", "Dad", "Daughter", "Son"],
+    "acceptable_answer": "Dad",
+    "played": false
+  }
+]

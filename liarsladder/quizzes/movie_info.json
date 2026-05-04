@@ -1,0 +1,38 @@
+[
+  {
+    "id": "movie_info_001",
+    "category": "Movie-Info",
+    "question": "Guess the movie",
+    "timer": 20,
+    "year": "2010",
+    "main_actors": "Leonardo DiCaprio, Joseph Gordon-Levitt",
+    "director": "Christopher Nolan",
+    "imdb_score": "8.8",
+    "acceptable_answers": ["Inception", "인셉션"],
+    "played": false
+  },
+  {
+    "id": "movie_info_002",
+    "category": "Movie-Info",
+    "question": "Guess the movie",
+    "timer": 20,
+    "year": "1994",
+    "main_actors": "Tom Hanks, Robin Wright",
+    "director": "Robert Zemeckis",
+    "imdb_score": "8.8",
+    "acceptable_answers": ["Forrest Gump", "포레스트 검프"],
+    "played": false
+  },
+  {
+    "id": "movie_info_003",
+    "category": "Movie-Info",
+    "question": "Guess the movie",
+    "timer": 20,
+    "year": "1994",
+    "main_actors": "John Travolta, Uma Thurman",
+    "director": "Quentin Tarantino",
+    "imdb_score": "8.8",
+    "acceptable_answers": ["Pulp Fiction", "펄프 픽션"],
+    "played": false
+  }
+]

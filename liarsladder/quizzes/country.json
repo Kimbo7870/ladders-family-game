@@ -1,0 +1,93 @@
+[
+  {
+    "id": "country_001",
+    "category": "Country",
+    "question": "Guess the country",
+    "timer": 15,
+    "images": {
+      "top": "media/images/south_korea_1.jpg",
+      "bottom_left": "media/images/south_korea_2.jpg",
+      "bottom_right": "media/images/south_korea_3.jpg"
+    },
+    "acceptable_answers": ["South Korea", "Korea", "Republic of Korea", "ROK", "한국", "대한민국", "남한"],
+    "played": false
+  },
+  {
+    "id": "country_002",
+    "category": "Country",
+    "question": "Guess the country",
+    "timer": 15,
+    "images": {
+      "top": "media/images/colombia_1.jpeg",
+      "bottom_left": "media/images/colombia_2.jpeg",
+      "bottom_right": "media/images/colombia_3.png"
+    },
+    "acceptable_answers": ["Colombia", "Columbia", "Republic of Colombia", "콜롬비아", "콜롬비아 공화국"],
+    "played": false
+  },
+  {
+    "id": "country_003",
+    "category": "Country",
+    "question": "Guess the country",
+    "timer": 15,
+    "images": {
+      "top": "media/images/france_1.jpg",
+      "bottom_left": "media/images/france_2.jpg",
+      "bottom_right": "media/images/france_3.jpg"
+    },
+    "acceptable_answers": ["France", "French Republic", "프랑스", "프랑스 공화국"],
+    "played": false
+  },
+  {
+    "id": "country_004",
+    "category": "Country",
+    "question": "Guess the country",
+    "timer": 15,
+    "images": {
+      "top": "media/images/mongolia_1.jpeg",
+      "bottom_left": "media/images/mongolia_2.jpg",
+      "bottom_right": "media/images/mongolia_3.jpg"
+    },
+    "acceptable_answers": ["Mongolia", "Mongol Uls", "몽골", "몽골국"],
+    "played": false
+  },
+  {
+    "id": "country_005",
+    "category": "Country",
+    "question": "Guess the country",
+    "timer": 15,
+    "images": {
+      "top": "media/images/netherlands_1.jpg",
+      "bottom_left": "media/images/netherlands_2.jpg",
+      "bottom_right": "media/images/netherlands_3.jpg"
+    },
+    "acceptable_answers": ["Netherlands", "The Netherlands", "Holland", "Nederland", "네덜란드", "네덜란드 왕국", "홀란드"],
+    "played": false
+  },
+  {
+    "id": "country_006",
+    "category": "Country",
+    "question": "Guess the country",
+    "timer": 15,
+    "images": {
+      "top": "media/images/norway_1.jpg",
+      "bottom_left": "media/images/norway_2.jpg",
+      "bottom_right": "media/images/norway_3.jpg"
+    },
+    "acceptable_answers": ["Norway", "Kingdom of Norway", "Norge", "Noreg", "노르웨이", "노르웨이 왕국"],
+    "played": false
+  },
+  {
+    "id": "country_007",
+    "category": "Country",
+    "question": "Guess the country",
+    "timer": 15,
+    "images": {
+      "top": "media/images/poland_1.jpg",
+      "bottom_left": "media/images/poland_2.jpg",
+      "bottom_right": "media/images/poland_3.png"
+    },
+    "acceptable_answers": ["Poland", "Republic of Poland", "Polska", "폴란드", "폴란드 공화국"],
+    "played": false
+  }
+]

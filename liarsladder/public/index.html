@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ladder Game TV</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body class="tv-body">
+    <div id="app" class="tv-app">
+      <main class="main-column">
+        <section id="banner" class="banner-zone"></section>
+        <section class="board-shell">
+          <div id="board" class="board"></div>
+          <div id="powerupOverlay" class="powerup-overlay hidden"></div>
+        </section>
+      </main>
+      <aside class="sidebar">
+        <section id="lobbyPanel" class="side-section"></section>
+        <section id="playerList" class="side-section"></section>
+        <section id="eventLog" class="side-section event-log-section"></section>
+      </aside>
+      <button id="settingsButton" class="icon-button settings-button" title="Settings">⚙</button>
+      <div id="settingsModal" class="modal hidden"></div>
+      <section id="quizCurtain" class="quiz-curtain hidden"></section>
+      <section id="summaryOverlay" class="summary-overlay hidden"></section>
+      <section id="winScreen" class="win-screen hidden"></section>
+    </div>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/js/tv.js"></script>
+  </body>
+</html>

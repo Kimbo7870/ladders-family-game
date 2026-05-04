@@ -1,0 +1,47 @@
+[
+  {
+    "id": "fifty_fifty_001",
+    "category": "50/50",
+    "question": "Is the E4 square in chess black or white?",
+    "timer": 15,
+    "options": ["Black", "White"],
+    "acceptable_answer": "White",
+    "played": false
+  },
+  {
+    "id": "fifty_fifty_002",
+    "category": "50/50",
+    "question": "On the South Korean flag, is the red half above the blue half or the blue half above the red half?",
+    "timer": 15,
+    "options": ["Red above blue", "Blue above red"],
+    "acceptable_answer": "Red above blue",
+    "played": false
+  },
+  {
+    "id": "fifty_fifty_003",
+    "category": "50/50",
+    "question": "Which hex code represents the color white?",
+    "timer": 15,
+    "options": ["#000000", "#FFFFFF"],
+    "acceptable_answer": "#FFFFFF",
+    "played": false
+  },
+  {
+    "id": "fifty_fifty_004",
+    "category": "50/50",
+    "question": "About how tall is Dad in centimeters?",
+    "timer": 15,
+    "options": ["180", "190"],
+    "acceptable_answer": "190",
+    "played": false
+  },
+  {
+    "id": "fifty_fifty_005",
+    "category": "50/50",
+    "question": "What day of the week was Dad born on?",
+    "timer": 15,
+    "options": ["Tuesday", "Thursday"],
+    "acceptable_answer": "Tuesday",
+    "played": false
+  }
+]
